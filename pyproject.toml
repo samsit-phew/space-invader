@@ -1,12 +1,19 @@
 [project]
-name = "spaceshooter"
-
-author = [user-name="samsit-phew",email="samsitkarki@gmail.com"]
-license = "MIT"
-version = "0.1.0"
-description = "Add your description here"
+name = "space-invader"
+dynamic = ["version"]              # assuming you're using dynamic version
+description = "A simple Space Invaders clone made with pygame-ce"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "pygame-ce>=2.5.7",
+    "pygame-ce >= 2.5.7",
 ]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "src/spaceshooter/__init__.py"   # should contain: __version__ = "0.1.0"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/spaceshooter"]
