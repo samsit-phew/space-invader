@@ -1,0 +1,12 @@
+[project]
+name = "spaceshooter"
+
+author = [user-name="samsit-phew",email="samsitkarki@gmail.com"]
+license = "MIT"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pygame-ce>=2.5.7",
+]
