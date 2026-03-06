@@ -17,3 +17,14 @@ path = "src/spaceshooter/__init__.py"   # should contain: __version__ = "0.1.0"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/spaceshooter"]
+
+
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/spaceshooter"]
+only-include = [
+    "src/spaceshooter",
+    "assets",
+    "high_score.json",
+    "HurmitNerdFont-Italic.otf",
+]
